@@ -8,13 +8,20 @@ $base-line-height: 1.5 !default;
 
 $spacing-unit:     30px !default;
 
-$text-color:       #333 !default;
-$background-color: #f8f9fa !default;
-$brand-color:      #2563eb !default;
+$text-color:       #1e293b !default;
+$background-color: #f1f5f9 !default;
+$brand-color:      #3b82f6 !default;
 
-$grey-color:       #828282 !default;
-$grey-color-light: lighten($grey-color, 40%) !default;
-$grey-color-dark:  darken($grey-color, 25%) !default;
+$grey-color:       #64748b !default;
+$grey-color-light: lighten($grey-color, 35%) !default;
+$grey-color-dark:  darken($grey-color, 20%) !default;
+
+// Blue theme colors
+$blue-primary:     #3b82f6 !default;  // Main blue
+$blue-secondary:   #1e40af !default;  // Darker blue
+$blue-light:       #dbeafe !default;  // Light blue background
+$blue-accent:      #60a5fa !default;  // Accent blue
+$blue-dark:        #1e3a8a !default;  // Very dark blue
 
 // Width of the content area
 $content-width:    800px !default;

@@ -31,9 +31,17 @@ To help developers at every level prepare for their next opportunity with confid
 - **Salary Negotiation** tactics for developers
 - **Career Transitions** into tech
 
+## 📺 Watch & Learn
+
+Prefer visual learning? Check out our [YouTube Channel](/youtube) for:
+- **Live coding sessions** with real-time problem solving
+- **Mock interviews** with detailed feedback
+- **System design walkthroughs** with visual diagrams
+- **Career advice** from industry professionals
+
 ## 📚 Start Your Journey
 
-New here? Check out our [Interview Prep Guide](/interview-prep) or browse our latest posts below. Remember, every prepared developer was once unprepared – you've got this!
+New here? Check out our [Interview Prep Guide](/interview-prep), watch our [YouTube videos](/youtube), or browse our latest posts below. Remember, every prepared developer was once unprepared – you've got this!
 
 ---
 

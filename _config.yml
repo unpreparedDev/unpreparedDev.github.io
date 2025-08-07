@@ -9,6 +9,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://unprepareddev.github.io" # the base hostname & protocol for your site
 twitter_username: unprepareddev
 github_username:  unprepareddev
+youtube_channel: unprepareddev
 
 # Build settings
 markdown: kramdown
@@ -46,6 +47,7 @@ date_format: "%B %d, %Y"
 header_pages:
   - index.md
   - blog.md
+  - youtube.md
   - interview-prep.md
   - career-guide.md
   - about.md
