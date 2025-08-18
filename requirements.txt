@@ -1,0 +1,13 @@
+# Markdown Editor Requirements
+# Install with: pip install -r requirements.txt
+
+# Core markdown processing
+markdown>=3.4.0
+
+# Optional: Enhanced markdown extensions
+pymdown-extensions>=9.0
+
+# Optional: Syntax highlighting for code blocks
+Pygments>=2.10.0
+
+# Note: tkinter comes built-in with Python, no need to install separately
